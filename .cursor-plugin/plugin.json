@@ -1,0 +1,37 @@
+{
+  "name": "meetful",
+  "displayName": "Meetful",
+  "version": "1.0.0",
+  "description": "Streamable HTTP MCP server for Meetful (meetful v1.1.0, 30 live tools): launch browser video rooms, read per-microphone speaker-attributed transcripts and verbatim quote-verified recaps, track commitments, draft follow-ups, join live calls as an agent, push multiplayer Make Live stage apps, send notetakers, and manage scheduling/booking links.",
+  "author": {
+    "name": "Meetful",
+    "email": "hello@meetful.com"
+  },
+  "publisher": "FlicLabs",
+  "homepage": "https://meetful.com/agents",
+  "repository": "https://github.com/FlicLabs/meetful-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "productivity",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "meetings",
+    "video-conferencing",
+    "transcription",
+    "meeting-notes",
+    "scheduling",
+    "booking",
+    "notetaker",
+    "streamable-http"
+  ],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "meetings",
+    "video-conferencing",
+    "transcription"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

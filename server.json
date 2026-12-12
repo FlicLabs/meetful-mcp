@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FlicLabs/meetful",
+  "title": "Meetful — AI Video Meetings, Per-Speaker Transcripts & Bookings MCP",
+  "description": "Start browser video rooms, read per-mic transcripts, quote-backed recaps, bookings & live apps.",
+  "version": "1.0.0",
+  "websiteUrl": "https://meetful.com/agents",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/FlicLabs/meetful-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/FlicLabs/meetful-mcp/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/FlicLabs/meetful-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://meetful.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for public booking availability and anonymous room tools; connect a Meetful account token at https://meetful.com/connect (or use the read/draft-only https://meetful.com/mcp/core profile) for personal recordings, transcripts, and calendar tasks.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meetful": {
+      "type": "http",
+      "url": "https://meetful.com/mcp"
+    }
+  }
+}

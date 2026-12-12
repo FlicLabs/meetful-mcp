@@ -1,0 +1,17 @@
+{
+  "name": "meetful",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@meetful.com"
+  },
+  "metadata": {
+    "description": "Official Meetful Cursor plugin marketplace: Start browser video rooms, read per-mic transcripts, quote-backed recaps, bookings & live apps."
+  },
+  "plugins": [
+    {
+      "name": "meetful",
+      "source": ".",
+      "description": "Streamable HTTP MCP server for Meetful (meetful v1.1.0, 30 live tools): launch browser video rooms, read per-microphone speaker-attributed transcripts and verbatim quote-verified recaps, track commitments, draft follow-ups, join live calls as an agent, push multiplayer Make Live stage apps, send notetakers, and manage scheduling/booking links."
+    }
+  ]
+}

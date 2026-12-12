@@ -1,0 +1,48 @@
+{
+  "name": "meetful",
+  "version": "1.0.0",
+  "description": "Streamable HTTP MCP server for Meetful (meetful v1.1.0, 30 live tools): launch browser video rooms, read per-microphone speaker-attributed transcripts and verbatim quote-verified recaps, track commitments, draft follow-ups, join live calls as an agent, push multiplayer Make Live stage apps, send notetakers, and manage scheduling/booking links.",
+  "author": {
+    "name": "Meetful",
+    "url": "https://meetful.com"
+  },
+  "homepage": "https://meetful.com/agents",
+  "repository": "https://github.com/FlicLabs/meetful-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "meetings",
+    "video-conferencing",
+    "transcription",
+    "meeting-notes",
+    "scheduling",
+    "booking",
+    "notetaker",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Meetful",
+    "shortDescription": "Video meetings, per-mic transcripts, quote recaps & bookings",
+    "longDescription": "Streamable HTTP MCP server for Meetful (meetful v1.1.0, 30 live tools): launch browser video rooms, read per-microphone speaker-attributed transcripts and verbatim quote-verified recaps, track commitments, draft follow-ups, join live calls as an agent, push multiplayer Make Live stage apps, send notetakers, and manage scheduling/booking links.",
+    "developerName": "Meetful",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://meetful.com/agents",
+    "supportURL": "https://meetful.com/agents",
+    "privacyPolicyURL": "https://meetful.com/privacy",
+    "defaultPrompt": [
+      "Start a new browser Meetful video room and return the join link.",
+      "Search my saved Meetful transcripts, pull verbatim quote evidence, and draft a follow-up brief.",
+      "Check open booking slots on a Meetful scheduling link and push a live interactive poll app to a call."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#4F46E5"
+  }
+}
